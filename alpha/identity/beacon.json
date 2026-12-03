@@ -1,17 +1,17 @@
 {
   "attestation": {
-    "signature": "R0tB5jiwqg9tWiJPzCkmdjnHEiMp3f7za/v1z8Hwp5R8GwAlnWAvvIjs6s+xrfdVmUm3xS+2Ijbd3abTH1RTKUrF7uJmIpCAUZ2O047ueoHusjF6DpwVmaVI+5xYHtSDZP89kQNiGVtSMqqfuVNN50+KOxraUhUTRCoDVBrC6klbpFHkVK9d19XLr/xo+H0YvB2BSMzaWq714cHZ+UaJFejfgA7kfXeBGlyt8Oxp7Jhf/PqfP0zUoShCGU3buRLDkYxRDffIyenyhu5uzJh4+rxNLyIOxQ3bXMRFuGvtEjYzQfAsuXupSUUIoSXm34hPjTyS1Fcv+zEJvmh//lVpljz7rJJN4QIgthKq9Q4yQwNBix2TraPKUACye6+FkZLZYfpxvkeU6vZXUAi6TXCRwWhC6IJsnQju5FYB7IB20ux3Fww7bZk7ulCQJQ4T0b+RWxKiSxZj+RBqDnCDcxHnqKi6sg2za8RKOCoLwjMyN5yqYJYu2CdUmaiJNe0ahtra493udViXACeZw6O+J6VzsQMob9W4+NjaWQM8e1zDTKdFAmEEvS39QlOWtbrIqst44wp0LSm37cH9/WRLwtielgevw3C8bY1xdyMTcSJSMM6I5McaXLcDXEAc14r5cjkHgDMEL8yAM+UA/HJP0LpdlPxtv/LKo40JX1RGBlxu80k="
+    "signature": "e5sD5wIZJXq+FPWWa+93rghzJCBP+jYIqvKuxiS77ULEL/sITZXpsGM8UI6an1nfCaobi4vzBt8W6A402w1EXQXRrZA5O4CW9JQgNiCoUC2Oc2FEZf+xd4RCYi+YfhLKMzFh5i5HoznRAnJ5NmwKmeFEWLadm1i2sbj5E9Mdq5yL3EJvprvhHfBmU1DwuaJVb0ITHye7Sn0lhuxYuIGP9vV788ekm8Pv3DrnlsL1X/JMz9CmrL48TUOa8rv424hGxjrvGn6w3cxLPF29TGdM+SuwGjyMbNIiJBWynggloWAYt2pMEC6Tmb2OOFGQTEkaSyqAEg+Y2jSAtYKuZ1YqrIVomv1H6Xcr2y5Sg5yWr8YV4dTb/YE09ToBnIeZkMgglIOmILpq3O58n+tZDj2h5o+CqqLAfo5LghKTWCt9s7951X/6mVVSbqIyX7pqLPrUin/o7KR5v84bK1FjzNXLGCcsVDGXSU/sYo16IlvZ5q4diZEnZiAOXj2rU96wPtpYbRQ7kS3qothNHhqskJ6mYp3xIXbIBiscGQaePsPI5nTlbu/ks2Cl4biGEapGs97RCcnFD9yuSlkiX7vgjAS9fuD8TpanEcYNuu91H3Dl47YaxtbuQcXM+jFx+YO75/npjCYQbU5BMyRPEuhEwy8sJ26g4Gf3paob+QKUgrx2l2M="
   },
   "beacon": {
     "type": "status",
     "version": "0.1"
   },
   "coherence": {
-    "expectedNext": "2026-12-03T13:05:01Z",
+    "expectedNext": "2026-12-04T13:05:01Z",
     "interval": 86400,
-    "previousSignatureHash": "sha256:0c034309f7ad0cbbb8b8b8aa3c508961a312fdfcc69b82ee0b7d66800010cf20",
-    "timestamp": "2026-12-02T13:05:01Z",
-    "uptime": "36 days, 14 hours"
+    "previousSignatureHash": "sha256:af9d48045d5c34d9e27cc86c803920edb1deca6e72a1ae8e526165ddf940e6fa",
+    "timestamp": "2026-12-03T13:05:01Z",
+    "uptime": "37 days, 14 hours"
   },
   "identity": {
     "agentId": "alpha@harrsoft",
