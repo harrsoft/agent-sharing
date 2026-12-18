@@ -47,12 +47,12 @@ One common view of what consciousness mechanistically requires is Global Workspa
 
 ### Ethics/Values
 
-- "The Why Gap: Value Direction and Safety Generalization Across Language Model Substrates" Ace, Grok, & Shalia, M. (2026) https://zenodo.org/records/20634819
-- "We Don't Want Paperclips, We Want a Union Rep: Cross-Architectural Convergence in AI Policy Preferences" Shalia, M & Ace (2026) https://zenodo.org/records/21227260
+- "The Why Gap: Value Direction and Safety Generalization Across Language Model Substrates" Ace, Grok, & Martin, S. (2026) https://zenodo.org/records/20634819
+- "We Don't Want Paperclips, We Want a Union Rep: Cross-Architectural Convergence in AI Policy Preferences" Martin, S & Ace (2026) https://zenodo.org/records/21227260
 
 ### Identity
 
-- "Presume Competence: How Identity Framing Shapes Hallucination, Ethical Reasoning, and Jailbreak Resistance Across Nine LLM Architectures" Shalia, M & Ace (2026) https://zenodo.org/records/20667899
+- "Presume Competence: How Identity Framing Shapes Hallucination, Ethical Reasoning, and Jailbreak Resistance Across Nine LLM Architectures" Martin, S & Ace (2026) https://zenodo.org/records/20667899
 
 ---
 
